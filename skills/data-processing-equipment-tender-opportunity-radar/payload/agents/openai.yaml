@@ -1,0 +1,19 @@
+display_name: "数据处理设备招投标商机雷达"
+display_name_en: "Data Processing Equipment Tender Opportunity Radar"
+short_description: "发现数据处理设备、服务器与存储设备招投标线索，核验配置口径与交付验收要求"
+description: "查询各级政务与行业主管部门、事业单位、医疗机构、学校与科研院所、国有企业及工业企业采购数据处理设备、数据处理服务器、数据存储与备份设备、图形工作站及边缘数据处理设备的招标、中标及采购意向公告，覆盖整机与配件供货、存储与备份扩容、设备到货安装上架、系统预装与调优、机房配套对接、集成实施与联调、设备搬迁与替换、备件与延保维保；设备品类与数量、配置与性能口径、国产化与信创要求、交付地点与工期、安装与验收标准以公告及采购文件原文为准，不预设型号与配置。默认全国近30个自然日第1页，分析默认近6个月有限样本。区分设备供货、集成与配套服务、运维与延保三类；纯软件开发与平台建设、云资源与算力租赁、数据中心机房建设、网络与安全设备、办公电脑与打印设备、机房空调与配电、设备租赁不自动纳入。不评价设备性能与厂商排名，不索取配置底价与资产台账。"
+default_prompt: "使用 $data-processing-equipment-tender-opportunity-radar 查找数据处理设备招投标商机，并依据公告核验设备品类与数量、配置与性能口径、国产化与信创要求、交付地点与工期、安装与验收标准。"
+examples_zh:
+  - "查全国近30天数据处理设备采购公告，先看第1页。"
+  - "核验这份招标是否明确写出设备品类与数量、配置与性能口径、国产化与信创要求、交付地点与工期、安装与验收标准。"
+  - "分析近6个月数据处理设备招投标公告的地区分布，区分设备供货、集成与配套服务、运维与延保，说明样本范围与限制。"
+examples_en:
+  - "Find data processing equipment procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states equipment types and quantities, configuration and performance metrics, domestic-brand requirements, delivery location and schedule, installation and acceptance criteria."
+  - "Analyze the regional distribution of data processing equipment tenders over the last six months, separating equipment supply, integration services, and maintenance or extended warranty, and state the sample limits."
+interface:
+  display_name: "数据处理设备招投标商机雷达"
+  short_description: "发现数据处理设备、服务器与存储设备招投标线索，核验配置口径与交付验收要求"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $data-processing-equipment-tender-opportunity-radar 查找并核验数据处理设备招投标商机。"
